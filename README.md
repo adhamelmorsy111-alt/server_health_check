@@ -1,4 +1,8 @@
+![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 # Server Health Check
+
 
 A Bash automation script designed to monitor the health of multiple remote Linux servers through SSH.
 
